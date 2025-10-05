@@ -1,0 +1,7 @@
+ticker,total_revenue_ttm,ebit_ttm,interest_expense_ttm,total_revenue_10k,ebit_10k,interest_expense_10k,book_value_equity,book_value_equity_10k,debt_book_value,debt_book_value_10k,data_quality,error_message
+AAPL,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+MSFT,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+GOOGL,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+AMZN,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+TSLA,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+BTI,,,,,,,,,,,error,"Failed to perform, curl: (6) Could not resolve host: query1.finance.yahoo.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
